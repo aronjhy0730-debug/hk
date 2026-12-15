@@ -1,0 +1,6 @@
+{
+  "name": "한끼 (HANKKI)",
+  "description": "조건에 맞춰 오늘의 한 끼를 추천받고 식사 기록을 관리하는 모바일 중심 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

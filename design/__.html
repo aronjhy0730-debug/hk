@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한끼 — 설정</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9c4aaf2e6778bef8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#972F14',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8462A',
+        'light-on-primary-container': '#FFE8E3',
+        'light-secondary': '#894F40',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDB19F',
+        'light-on-secondary-container': '#794134',
+        'light-tertiary': '#005B71',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007591',
+        'light-on-tertiary-container': '#D5F2FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#1F1B14',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#E2D9CE',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E7',
+        'light-surface-container': '#F6ECE1',
+        'light-surface-container-high': '#F1E7DC',
+        'light-surface-container-highest': '#EBE1D6',
+        'light-on-surface': '#1F1B14',
+        'light-surface-variant': '#FCDBD4',
+        'light-on-surface-variant': '#58423C',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DFC0B8',
+        'light-inverse-surface': '#353028',
+        'light-inverse-on-surface': '#F9EFE4',
+        'light-inverse-primary': '#FFB4A2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans KR"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '15px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-light-surface">
+
+    <!-- Contextual Header (Task Flow: Back button, no root tabs) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant bg-light-surface sticky top-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../explore-home/ExploreHome.html" aria-label="이전 화면으로" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </a>
+        <h1 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">설정</h1>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-section">
+
+      <!-- Section 1: 추천 기본 설정 -->
+      <section class="flex flex-col">
+        <div class="pb-gutter-sm border-b border-light-outline-variant">
+          <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">추천 기본 설정</h2>
+        </div>
+
+        <!-- Default Meal Time -->
+        <div class="py-gutter-lg flex flex-col gap-gutter-sm border-b border-light-outline-variant">
+          <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">기본 식사 시간대</span>
+          <div class="grid grid-cols-4 gap-gutter-sm">
+            <button type="button" data-default-meal="아침" class="default-meal-btn py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">아침</span>
+            </button>
+            <button type="button" data-default-meal="점심" aria-pressed="true" class="default-meal-btn py-gutter-sm rounded border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md">
+              <span data-design-text-token="label-md">점심</span>
+            </button>
+            <button type="button" data-default-meal="저녁" class="default-meal-btn py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">저녁</span>
+            </button>
+            <button type="button" data-default-meal="야식" class="default-meal-btn py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">야식</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Exclude Recent Meals Toggle -->
+        <div class="py-gutter-lg flex items-center justify-between gap-gutter-md border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">최근 먹은 메뉴 제외</span>
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">최근 3일 내 기록된 메뉴는 추천에서 건너뜁니다.</span>
+          </div>
+          <button id="exclude-recent-toggle" type="button" role="switch" aria-checked="true" aria-label="최근 먹은 메뉴 제외" class="w-12 h-7 rounded-full bg-light-primary p-1 flex items-center justify-end transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-on-primary"></span>
+          </button>
+        </div>
+
+        <!-- Disliked / Allergy Ingredients -->
+        <div class="py-gutter-lg flex flex-col gap-gutter-sm border-b border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">제외할 재료</span>
+            <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">선택한 재료가 포함된 메뉴는 추천하지 않아요.</span>
+          </div>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" aria-pressed="false" class="avoid-chip px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">갑각류</span>
+            </button>
+            <button type="button" aria-pressed="false" class="avoid-chip px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">견과류</span>
+            </button>
+            <button type="button" aria-pressed="true" class="avoid-chip px-gutter-md py-gutter-xs rounded border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md">
+              <span data-design-text-token="label-md">고수</span>
+            </button>
+            <button type="button" aria-pressed="false" class="avoid-chip px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">매운맛</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: 외부 앱 연동 -->
+      <section class="flex flex-col">
+        <div class="pb-gutter-sm border-b border-light-outline-variant">
+          <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">외부 앱 연동</h2>
+        </div>
+
+        <div class="py-gutter-lg flex items-center justify-between gap-gutter-md border-b border-light-outline-variant">
+          <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">기본 지도 앱</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" class="map-pref-btn px-gutter-md py-gutter-xs rounded border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md">
+              <span data-design-text-token="label-md">네이버 지도</span>
+            </button>
+            <button type="button" class="map-pref-btn px-gutter-md py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">카카오맵</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 앱 정보 & 데이터 관리 (Destructive action isolated at bottom) -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between py-gutter-md border-b border-light-outline-variant">
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">앱 버전</span>
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">v1.0.0</span>
+        </div>
+
+        <button id="reset-history-btn" type="button" class="w-full py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-error hover:bg-light-error-container transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">내 식사 기록 초기화</span>
+        </button>
+
+        <p id="reset-feedback" class="hidden text-center font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+          저장된 식사 기록이 초기화되었어요.
+        </p>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function() {
+      document.querySelectorAll('.default-meal-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.default-meal-btn').forEach(function(b) {
+            b.classList.remove('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+            b.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          btn.classList.add('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+          btn.setAttribute('aria-pressed', 'true');
+          try { localStorage.setItem('baegopa_default_meal', btn.getAttribute('data-default-meal')); } catch (e) {}
+        });
+      });
+
+      const toggle = document.getElementById('exclude-recent-toggle');
+      if (toggle) {
+        toggle.addEventListener('click', function() {
+          const isOn = toggle.getAttribute('aria-checked') === 'true';
+          toggle.setAttribute('aria-checked', String(!isOn));
+          toggle.classList.toggle('bg-light-primary', !isOn);
+          toggle.classList.toggle('justify-end', !isOn);
+          toggle.classList.toggle('bg-light-surface-container-highest', isOn);
+          toggle.classList.toggle('justify-start', isOn);
+        });
+      }
+
+      document.querySelectorAll('.avoid-chip').forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          const active = chip.getAttribute('aria-pressed') === 'true';
+          chip.setAttribute('aria-pressed', String(!active));
+          chip.classList.toggle('border-light-primary', !active);
+          chip.classList.toggle('bg-light-surface-variant', !active);
+          chip.classList.toggle('text-light-primary', !active);
+          chip.classList.toggle('border-light-outline-variant', active);
+          chip.classList.toggle('bg-light-surface-container-lowest', active);
+          chip.classList.toggle('text-light-on-surface', active);
+
+          const avoidList = [];
+          document.querySelectorAll('.avoid-chip').forEach(function(c) {
+            if (c.getAttribute('aria-pressed') === 'true') {
+              avoidList.push(c.textContent.trim());
+            }
+          });
+          try { localStorage.setItem('baegopa_avoid', JSON.stringify(avoidList)); } catch (e) {}
+        });
+      });
+
+      document.querySelectorAll('.map-pref-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.map-pref-btn').forEach(function(b) {
+            b.classList.remove('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+            b.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          });
+          btn.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          btn.classList.add('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+        });
+      });
+
+      const resetBtn = document.getElementById('reset-history-btn');
+      const resetFeedback = document.getElementById('reset-feedback');
+      if (resetBtn && resetFeedback) {
+        resetBtn.addEventListener('click', function() {
+          try {
+            localStorage.removeItem('baegopa_meals');
+            localStorage.setItem('baegopa_meals_cleared', 'true');
+          } catch (e) {}
+          resetFeedback.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

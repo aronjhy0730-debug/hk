@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한끼 — 한 끼 결정하기</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9c4aaf2e6778bef8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#972F14',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B8462A',
+        'light-on-primary-container': '#FFE8E3',
+        'light-secondary': '#894F40',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDB19F',
+        'light-on-secondary-container': '#794134',
+        'light-tertiary': '#005B71',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007591',
+        'light-on-tertiary-container': '#D5F2FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F3',
+        'light-on-background': '#1F1B14',
+        'light-surface': '#FFF8F3',
+        'light-surface-dim': '#E2D9CE',
+        'light-surface-bright': '#FFF8F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF2E7',
+        'light-surface-container': '#F6ECE1',
+        'light-surface-container-high': '#F1E7DC',
+        'light-surface-container-highest': '#EBE1D6',
+        'light-on-surface': '#1F1B14',
+        'light-surface-variant': '#FCDBD4',
+        'light-on-surface-variant': '#58423C',
+        'light-outline': '#8B716B',
+        'light-outline-variant': '#DFC0B8',
+        'light-inverse-surface': '#353028',
+        'light-inverse-on-surface': '#F9EFE4',
+        'light-inverse-primary': '#FFB4A2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Sans KR"', 'sans-serif'],
+        'headline': ['"Noto Sans KR"', 'sans-serif'],
+        'title': ['"Noto Sans KR"', 'sans-serif'],
+        'body': ['"Noto Sans KR"', 'sans-serif'],
+        'label': ['"Noto Sans KR"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '15px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col justify-between bg-light-surface">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between border-b border-light-outline-variant bg-light-surface sticky top-0 z-20">
+      <a href="ExploreHome.html" class="inline-flex items-center gap-gutter-sm">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+          <path d="M4 13C4 17.4183 7.58172 21 12 21C16.4183 21 20 17.4183 20 13H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+          <path d="M8.5 9.5C8.5 8 9.5 7 9.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+          <path d="M12 9.5C12 8 13 7 13 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+          <path d="M15.5 9.5C15.5 8 16.5 7 16.5 5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="inline-flex items-baseline gap-gutter-xs">
+          <span class="font-title text-title-md tracking-tight text-light-on-surface" data-design-text-token="title-md">한끼</span>
+          <span class="font-mono text-label-md tracking-widest text-light-primary" data-design-text-token="label-md">HANKKI</span>
+        </span>
+      </a>
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: chip-with-icon -->
+        <button id="meal-time-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span id="meal-time-label" class="font-label text-label-lg" data-design-text-token="label-lg">점심</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+        </button>
+        <!-- COMPONENT: button-icon -->
+        <a href="../settings/Settings.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="설정 열기" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined">settings</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Hero Title & Editorial Image -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">한 끼 결정하기</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+            조건 없이 시작하거나, 필요한 조건만 지정하세요.
+          </p>
+        </div>
+        <figure class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxQku686rIeDsMOcsvuIg_I8ZPE46DVt0thiPY4XgsLdmYQ7w9Klh1hNOAGauyknoZ9E7PDc0LWDi1_hOObedD6NDCdsRH2kCSnwOlYLoqcELp_ll4IqEudxvq9afm-M3kPbRiPsJEzSZcCshL4K_o7Q-87qE4TdIWh53eL9fjADe_5W0_Uux81RwPur3goyJHdGAMAFppi4F4iEndjGVtch5GLyJkdTLiA6L0RD2jv31jhC-hIZ_G2q21" alt="따뜻한 한 끼 식탁" class="w-full h-40 object-cover" data-stitch-original-src="0b56c18f6ce1306b===../../images/hero_hankki_table.jpg">
+        </figure>
+      </section>
+
+      <!-- Selection Conditions (Reference-faithful hairline list) -->
+      <section class="flex flex-col">
+        <div class="pb-gutter-sm border-b border-light-outline-variant">
+          <h2 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">선택 조건</h2>
+        </div>
+
+        <button id="open-filter-cuisine" type="button" class="w-full py-gutter-lg flex items-center justify-between border-b border-light-outline-variant text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">음식 종류</span>
+          <span class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span id="selected-cuisine-text" class="font-body text-body-md" data-design-text-token="body-md">중식</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </span>
+        </button>
+
+        <button id="open-filter-style" type="button" class="w-full py-gutter-lg flex items-center justify-between border-b border-light-outline-variant text-left hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="font-body text-body-lg text-light-on-surface" data-design-text-token="body-lg">음식 구성</span>
+          <span class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span id="selected-soup-text" class="font-body text-body-md" data-design-text-token="body-md">국물 없음</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </span>
+        </button>
+
+        <p class="pt-gutter-md font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">
+          조건은 추천을 받은 뒤에도 바꿀 수 있어요.
+        </p>
+      </section>
+
+      <!-- Primary Action CTA -->
+      <section class="flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: button-primary -->
+        <a id="recommend-cta" href="../explore-result/ExploreResult.html?cuisine=중식&amp;soup=국물%20없음&amp;meal=점심" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-lg rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">메뉴 추천받기</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Condition Filter Bottom Sheet (Hidden by default, opens on click) -->
+    <div id="filter-sheet" class="fixed inset-0 z-30 hidden" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div id="sheet-backdrop" class="absolute inset-0 bg-light-scrim opacity-40"></div>
+      <div class="absolute bottom-0 inset-x-0 max-w-md mx-auto bg-light-surface-container-lowest rounded-t-xl border-t border-light-outline-variant p-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+          <h3 id="sheet-title" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">조건 조정</h3>
+          <button id="close-sheet-btn" type="button" aria-label="닫기" class="w-8 h-8 inline-flex items-center justify-center rounded-full text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">음식 종류 · 복수 선택</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" data-cuisine-opt="한식" aria-pressed="false" class="cuisine-chip px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left font-label text-label-md">
+              <span data-design-text-token="label-md">한식</span>
+            </button>
+            <button type="button" data-cuisine-opt="중식" aria-pressed="true" class="cuisine-chip px-gutter-md py-gutter-md rounded border border-light-primary bg-light-surface-variant text-light-primary text-left font-label text-label-md">
+              <span data-design-text-token="label-md">중식</span>
+            </button>
+            <button type="button" data-cuisine-opt="일식" aria-pressed="false" class="cuisine-chip px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left font-label text-label-md">
+              <span data-design-text-token="label-md">일식</span>
+            </button>
+            <button type="button" data-cuisine-opt="양식" aria-pressed="false" class="cuisine-chip px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface text-left font-label text-label-md">
+              <span data-design-text-token="label-md">양식</span>
+            </button>
+          </div>
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">아무것도 고르지 않으면 전체 종류를 포함해요.</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">국물 여부</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-soup-opt="상관없음" class="soup-chip px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">상관없음</span>
+            </button>
+            <button type="button" data-soup-opt="국물 있음" class="soup-chip px-gutter-md py-gutter-md rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md">
+              <span data-design-text-token="label-md">국물 있음</span>
+            </button>
+            <button type="button" data-soup-opt="국물 없음" aria-pressed="true" class="soup-chip px-gutter-md py-gutter-md rounded border border-light-primary bg-light-surface-variant text-light-primary font-label text-label-md">
+              <span data-design-text-token="label-md">국물 없음</span>
+            </button>
+          </div>
+        </div>
+
+        <button id="apply-sheet-btn" type="button" class="w-full py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span data-design-text-token="label-lg">조건 적용하기</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Tab Navigation -->
+    <!-- COMPONENT: tabs-horizontal -->
+    <nav data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" aria-label="메인 내비게이션" class="w-full bg-light-surface border-t border-light-outline-variant sticky bottom-0 z-20">
+      <div class="grid grid-cols-2">
+        <a href="ExploreHome.html" aria-current="page" class="py-gutter-lg flex items-center justify-center border-t-2 border-light-primary text-light-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">추천</span>
+        </a>
+        <a href="../food-dex/FoodDex.html" class="py-gutter-lg flex items-center justify-center border-t-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">내 식사</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function() {
+      const mealTimes = ['점심', '저녁', '야식', '아침'];
+      let mealIdx = 0;
+      let selectedCuisines = ['중식'];
+      let selectedSoup = '국물 없음';
+
+      const mealBtn = document.getElementById('meal-time-btn');
+      const mealLabel = document.getElementById('meal-time-label');
+      const ctaLink = document.getElementById('recommend-cta');
+
+      try {
+        const savedMeal = localStorage.getItem('baegopa_default_meal');
+        if (savedMeal && mealTimes.indexOf(savedMeal) !== -1) {
+          mealIdx = mealTimes.indexOf(savedMeal);
+          if (mealLabel) mealLabel.textContent = savedMeal;
+        }
+      } catch (e) {}
+
+      function syncConditionState() {
+        const cuisineLabel = selectedCuisines.length > 0 ? selectedCuisines.join(', ') : '전체';
+        const cuisineEl = document.getElementById('selected-cuisine-text');
+        const soupEl = document.getElementById('selected-soup-text');
+        if (cuisineEl) cuisineEl.textContent = cuisineLabel;
+        if (soupEl) soupEl.textContent = selectedSoup;
+
+        const currentMeal = mealTimes[mealIdx];
+        if (ctaLink) {
+          const params = new URLSearchParams({
+            cuisine: selectedCuisines.join(','),
+            soup: selectedSoup,
+            meal: currentMeal
+          });
+          ctaLink.href = '../explore-result/ExploreResult.html?' + params.toString();
+        }
+        try {
+          localStorage.setItem('baegopa_last_filter', JSON.stringify({
+            cuisines: selectedCuisines,
+            soup: selectedSoup,
+            meal: currentMeal
+          }));
+        } catch (e) {}
+      }
+
+      if (mealBtn && mealLabel) {
+        mealBtn.addEventListener('click', function() {
+          mealIdx = (mealIdx + 1) % mealTimes.length;
+          mealLabel.textContent = mealTimes[mealIdx];
+          syncConditionState();
+        });
+      }
+
+      const sheet = document.getElementById('filter-sheet');
+      const openBtns = [document.getElementById('open-filter-cuisine'), document.getElementById('open-filter-style')];
+      const closeBtn = document.getElementById('close-sheet-btn');
+      const backdrop = document.getElementById('sheet-backdrop');
+      const applyBtn = document.getElementById('apply-sheet-btn');
+
+      openBtns.forEach(function(btn) {
+        if (btn) btn.addEventListener('click', function() { sheet.classList.remove('hidden'); });
+      });
+      [closeBtn, backdrop, applyBtn].forEach(function(el) {
+        if (el) el.addEventListener('click', function() { sheet.classList.add('hidden'); });
+      });
+
+      document.querySelectorAll('.cuisine-chip').forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          const opt = chip.getAttribute('data-cuisine-opt');
+          const idx = selectedCuisines.indexOf(opt);
+          const isSelected = idx === -1;
+          if (isSelected) {
+            selectedCuisines.push(opt);
+          } else {
+            selectedCuisines.splice(idx, 1);
+          }
+          chip.setAttribute('aria-pressed', String(isSelected));
+          chip.classList.toggle('border-light-primary', isSelected);
+          chip.classList.toggle('bg-light-surface-variant', isSelected);
+          chip.classList.toggle('text-light-primary', isSelected);
+          chip.classList.toggle('border-light-outline-variant', !isSelected);
+          chip.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+          chip.classList.toggle('text-light-on-surface', !isSelected);
+          syncConditionState();
+        });
+      });
+
+      document.querySelectorAll('.soup-chip').forEach(function(chip) {
+        chip.addEventListener('click', function() {
+          document.querySelectorAll('.soup-chip').forEach(function(c) {
+            c.classList.remove('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+            c.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            c.setAttribute('aria-pressed', 'false');
+          });
+          chip.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+          chip.classList.add('border-light-primary', 'bg-light-surface-variant', 'text-light-primary');
+          chip.setAttribute('aria-pressed', 'true');
+          selectedSoup = chip.getAttribute('data-soup-opt');
+          syncConditionState();
+        });
+      });
+
+      syncConditionState();
+    })();
+  </script>
+
+
+</body></html>
